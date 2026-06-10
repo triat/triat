@@ -16,5 +16,5 @@ I build **[CyberSens](https://cybersens.ch)** — making cybersecurity accessibl
 
 #### Elsewhere
 
-[![Website](https://img.shields.io/badge/riat.dev-2b2b2b?style=flat-square&logo=hkeybase&logoColor=white)](https://riat.dev)
+[![Website](https://img.shields.io/badge/riat.dev-2b2b2b?style=flat-square&logo=icloud&logoColor=white)](https://riat.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tom-riat/)
