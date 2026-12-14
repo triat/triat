@@ -2,7 +2,7 @@
 
 **Security-minded developer · DevSecOps · Switzerland 🇨🇭**
 
-👋 Yet another human — one who enjoys breaking things to make them safer.
+👋 Yet another human, one who enjoys breaking things to make them safer.
 
 #### Tech I reach for
 
