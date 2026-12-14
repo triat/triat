@@ -4,8 +4,6 @@
 
 👋 Yet another human — one who enjoys breaking things to make them safer.
 
-I build **[CyberSens](https://cybersens.ch)** — making cybersecurity accessible to individuals and small businesses. Mostly Python and infrastructure, with a soft spot for clean code and security automation.
-
 #### Tech I reach for
 
 ![Python](https://img.shields.io/badge/Python-2b2b2b?style=flat-square&logo=python&logoColor=white)
